@@ -1,0 +1,10 @@
+langchain
+langchain-community
+langchain-experimental
+langchain-openai
+youtube-transcript-api
+faiss-cpu
+python-dotenv
+openai
+sentence-transformers
+pydantic
